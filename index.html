@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumiere Earrings - Handcrafted Jewelry</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Lumiere</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </button>
+                <a href="cart.html" class="cart-link" aria-label="Shopping cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    <span class="cart-count" id="cart-count">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle">Handcrafted with Love</p>
+                <h1 class="hero-title">Elegance in<br>Every Detail</h1>
+                <p class="hero-description">Discover our curated collection of handcrafted earrings, designed to add a touch of sophistication to every moment.</p>
+                <a href="shop.html" class="btn btn-primary">Shop Collection</a>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-placeholder">
+                    <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="500" rx="20" fill="#F5EDE3"/>
+                        <circle cx="200" cy="180" r="60" fill="#D4A574" opacity="0.3"/>
+                        <path d="M200 240 L180 340 Q200 360 220 340 Z" fill="#D4A574" opacity="0.5"/>
+                        <circle cx="200" cy="180" r="15" fill="#D4A574"/>
+                        <path d="M200 195 L190 280 Q200 295 210 280 Z" fill="#C4956A"/>
+                        <circle cx="200" cy="290" r="8" fill="#B8860B"/>
+                        <text x="200" y="420" text-anchor="middle" fill="#8B7355" font-family="serif" font-size="18">Lumiere Collection</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">Shop by Style</h2>
+                <div class="categories-grid">
+                    <a href="shop.html?category=studs" class="category-card">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="12" fill="#D4A574"/><circle cx="40" cy="40" r="20" stroke="#D4A574" stroke-width="1.5" fill="none"/></svg>
+                        </div>
+                        <h3>Studs</h3>
+                        <p>Timeless & minimal</p>
+                    </a>
+                    <a href="shop.html?category=drops" class="category-card">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="25" r="6" fill="#D4A574"/><path d="M40 31 L35 60 Q40 68 45 60 Z" fill="#D4A574"/></svg>
+                        </div>
+                        <h3>Drops</h3>
+                        <p>Elegant & flowing</p>
+                    </a>
+                    <a href="shop.html?category=hoops" class="category-card">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="22" stroke="#D4A574" stroke-width="3" fill="none"/><circle cx="40" cy="18" r="4" fill="#D4A574"/></svg>
+                        </div>
+                        <h3>Hoops</h3>
+                        <p>Bold & classic</p>
+                    </a>
+                    <a href="shop.html?category=statement" class="category-card">
+                        <div class="category-icon">
+                            <svg viewBox="0 0 80 80" fill="none"><path d="M40 15 L55 30 L55 55 L40 65 L25 55 L25 30 Z" fill="#D4A574" opacity="0.3"/><path d="M40 22 L50 32 L50 50 L40 58 L30 50 L30 32 Z" fill="#D4A574"/></svg>
+                        </div>
+                        <h3>Statement</h3>
+                        <p>Daring & unique</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Best Sellers</h2>
+                    <a href="shop.html" class="section-link">View All</a>
+                </div>
+                <div class="products-grid" id="featured-products">
+                    <!-- Products injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Banner -->
+        <section class="promo-banner">
+            <div class="container">
+                <div class="promo-content">
+                    <h2>New Arrivals</h2>
+                    <p>Explore our latest collection of spring-inspired earrings, crafted with ethically sourced materials.</p>
+                    <a href="shop.html?category=new" class="btn btn-secondary">Discover Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"These earrings are absolutely stunning. The craftsmanship is impeccable and they're so lightweight and comfortable."</p>
+                        <span class="testimonial-author">- Sarah M.</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"I've received so many compliments on my Lumiere hoops. They elevate every outfit effortlessly."</p>
+                        <span class="testimonial-author">- Jessica L.</span>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                        <p>"Beautiful packaging, fast shipping, and the earrings exceeded my expectations. Will definitely order again!"</p>
+                        <span class="testimonial-author">- Emily R.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <h2>Join the Lumiere Family</h2>
+                <p>Subscribe for exclusive offers, new arrivals, and 10% off your first order.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 class="logo">Lumiere</h3>
+                    <p>Handcrafted earrings designed to illuminate your unique beauty.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html?category=studs">Studs</a></li>
+                        <li><a href="shop.html?category=drops">Drops</a></li>
+                        <li><a href="shop.html?category=hoops">Hoops</a></li>
+                        <li><a href="shop.html?category=statement">Statement</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumiere Earrings. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
